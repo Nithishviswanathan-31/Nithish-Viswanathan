@@ -76,11 +76,11 @@ My work sits at the intersection of cybersecurity, machine learning, and blockch
 
 ## 📊 GitHub stats
 
-![Nithish's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true)
+![Nithish's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nithishviswanathan-31&show_icons=true&theme=default&hide_border=true)
 
 ---
 
 ## 📫 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nothishviswanathan-31)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithish-viswanathan)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nithishviswanathan31@gmail.com)
